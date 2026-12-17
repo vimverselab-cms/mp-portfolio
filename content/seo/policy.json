@@ -1,0 +1,35 @@
+{
+  "title": "Privacy, terms and service policy | Office of the Member of Parliament",
+  "description": "How the constituency office handles citizen data, the terms of this website, the refund and service rules, and the appointment and document policy.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/14544989/pexels-photo-14544989.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Privacy, terms and service policy — Office of the Member of Parliament",
+    "description": "Privacy, terms of use, refund and service, and booking and delivery policy for the citizen desk.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary",
+    "title": "Privacy, terms and service policy",
+    "description": "How the office handles citizen data, service standards, appointments and refunds."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy, terms and service policy",
+    "description": "Privacy, terms of use, refund and service, and booking and delivery policy for the citizen desk.",
+    "inLanguage": [
+      "bn",
+      "en"
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" id=\"meta-theme\" content=\"#FBFAF7\">"
+  ]
+}

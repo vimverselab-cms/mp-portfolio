@@ -1,0 +1,16 @@
+{
+  "name": "Member of Parliament",
+  "tagline": "",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Member of Parliament",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "",
+  "phone": "",
+  "address": "",
+  "social": []
+}

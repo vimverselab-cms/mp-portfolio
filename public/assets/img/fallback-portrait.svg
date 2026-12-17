@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Portrait placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5F1E8"/>
+      <stop offset="1" stop-color="#E6EBDD"/>
+    </linearGradient>
+    <linearGradient id="arch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#163A66"/>
+      <stop offset="1" stop-color="#0B2545"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <path d="M120 880V430a280 280 0 0 1 560 0v450z" fill="url(#arch)"/>
+  <path d="M164 880V438a236 236 0 0 1 472 0v442" fill="none" stroke="#C9A227" stroke-width="3" opacity=".8"/>
+  <circle cx="400" cy="470" r="108" fill="#FBFAF7" opacity=".16"/>
+  <path d="M266 880c0-118 60-196 134-196s134 78 134 196" fill="#FBFAF7" opacity=".13"/>
+  <path d="M110 880h580" stroke="#C9A227" stroke-width="2"/>
+  <text x="400" y="938" fill="#5A626C" font-family="Georgia, serif" font-size="26" text-anchor="middle" letter-spacing="8">PORTRAIT</text>
+  <text x="400" y="970" fill="#8B6A0E" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" letter-spacing="4">NABAGRAM-2</text>
+</svg>

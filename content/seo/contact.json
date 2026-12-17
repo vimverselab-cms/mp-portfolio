@@ -1,0 +1,35 @@
+{
+  "title": "Citizen desk — complaint, suggestion, appointment | Office of the Member of Parliament",
+  "description": "Contact the constituency citizen desk. Send a complaint, a suggestion or an appointment request on WhatsApp. Free, with a reference number and a first reply within three working days.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/36384099/pexels-photo-36384099.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Citizen desk — say it once, get a reference",
+    "description": "Complaints, suggestions and appointment requests go to the office WhatsApp with a reference number. Free, no agent, no online payment.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Citizen desk — say it once, get a reference",
+    "description": "Send a complaint, suggestion or appointment request to the constituency office. Free, with a reference number."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Citizen desk",
+    "description": "A citizen desk for complaints, suggestions and appointment requests.",
+    "inLanguage": [
+      "bn",
+      "en"
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" id=\"meta-theme\" content=\"#FBFAF7\">"
+  ]
+}

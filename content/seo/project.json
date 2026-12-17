@@ -1,0 +1,61 @@
+{
+  "title": "Development project | Office of the Member of Parliament",
+  "description": "A development project in Nabagram-2 with its approved budget, physical progress, timeline, milestones, site photos and a way to report an issue to the citizen desk.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/18746989/pexels-photo-18746989.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Development project — Nabagram-2",
+    "description": "Budget, progress, milestones and updates for a development project in Nabagram-2.",
+    "type": "article"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Development project — Nabagram-2",
+    "description": "Budget, progress, milestones and updates for a development project in Nabagram-2."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Development project",
+        "description": "Budget, progress, milestones and updates for a development project in Nabagram-2.",
+        "inLanguage": [
+          "bn",
+          "en"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Development",
+            "item": "/#development"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Project"
+          }
+        ]
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" id=\"meta-theme\" content=\"#FBFAF7\">"
+  ]
+}

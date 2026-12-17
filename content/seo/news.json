@@ -1,0 +1,35 @@
+{
+  "title": "News & press | Office of the Member of Parliament",
+  "description": "News, press notes and monthly updates from the constituency office: development projects, parliamentary activity, citizen desk summaries and community events.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/18746989/pexels-photo-18746989.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "News & press — Office of the Member of Parliament",
+    "description": "Project updates, parliamentary notes, citizen desk summaries and community news from Nabagram-2.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "News & press — Office of the Member of Parliament",
+    "description": "Project updates, parliamentary notes, citizen desk summaries and community news from Nabagram-2."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "News and press",
+    "description": "Project updates, parliamentary notes and citizen desk summaries from Nabagram-2.",
+    "inLanguage": [
+      "bn",
+      "en"
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" id=\"meta-theme\" content=\"#FBFAF7\">"
+  ]
+}

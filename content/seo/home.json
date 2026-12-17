@@ -1,0 +1,62 @@
+{
+  "title": "Member of Parliament — Constituency portfolio",
+  "description": "A constituency portfolio for Nabagram-2: development projects, parliamentary activity, news, events and a citizen desk for complaints, suggestions and appointments. No payment is taken online.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/7580763/pexels-photo-7580763.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Member of Parliament — Nabagram-2 constituency portfolio",
+    "description": "Development projects, parliamentary activity, news, events and a citizen desk that keeps a reference for every complaint, suggestion and appointment.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Member of Parliament — Nabagram-2 constituency portfolio",
+    "description": "Development work, parliament activity and a citizen desk with a reference number for every submission."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "name": "Farhan Kabir Chowdhury",
+        "jobTitle": "Member of Parliament",
+        "description": "Fictional sample representative for Nabagram-2, North Bengal, used in this website theme.",
+        "image": "https://images.pexels.com/photos/7580763/pexels-photo-7580763.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Nabagram-2, North Bengal"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Nabagram-2",
+          "addressCountry": "BD"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "name": "Office of the Member of Parliament, Nabagram-2",
+        "description": "Development work, parliamentary activity and a citizen desk for Nabagram-2.",
+        "inLanguage": [
+          "bn",
+          "en"
+        ]
+      },
+      {
+        "@type": "GovernmentOffice",
+        "name": "Citizen Desk, Nabagram-2",
+        "description": "A sample constituency office that receives complaints, suggestions and appointment requests.",
+        "areaServed": "Nabagram-2",
+        "openingHours": "Sa-Th 10:00-17:00"
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" id=\"meta-theme\" content=\"#FBFAF7\">"
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Office of the Member of Parliament",
+  "text2": "Chat on WhatsApp",
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 42,
+    "height": 42,
+    "loading": "eager"
+  },
+  "image2": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 42,
+    "height": 42,
+    "loading": "eager"
+  },
+  "text3": "Member of Parliament",
+  "text4": "Member of Parliament · Nabagram-2",
+  "link2": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Vision",
+    "href": "/#vision",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Development",
+    "href": "/#development",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Parliament",
+    "href": "/#parliament",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "News",
+    "href": "/#news",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Events",
+    "href": "/#events",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Gallery",
+    "href": "/#gallery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text5": "Citizen desk",
+  "text6": "EN",
+  "link9": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Development",
+    "href": "/#development",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text7": "Project",
+  "text8": "Development project",
+  "text9": "Loading the project record…",
+  "text10": "That project could not be found.",
+  "text11": "The link may be old. Browse all development projects instead.",
+  "text12": "Back to development work",
+  "image3": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 40,
+    "height": 40,
+    "loading": "eager"
+  },
+  "text13": "Member of Parliament",
+  "text14": "Member of Parliament · Nabagram-2",
+  "text15": "A constituency office for Nabagram-2. Development work, parliamentary activity and a citizen desk that keeps a record.",
+  "text16": "Explore",
+  "link11": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Vision",
+    "href": "/#vision",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Development",
+    "href": "/#development",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Parliament",
+    "href": "/#parliament",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "News",
+    "href": "/news",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Gallery",
+    "href": "/#gallery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text17": "Citizen desk",
+  "link17": {
+    "text": "Complaint",
+    "href": "/contact?tab=complaint",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Suggestion",
+    "href": "/contact?tab=suggestion",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Appointment",
+    "href": "/contact?tab=appointment",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text18": "Friday closed",
+  "text19": "Contact the office",
+  "text20": "WhatsApp the office",
+  "text21": "Office hours",
+  "text22": "How it works",
+  "text23": "01",
+  "text24": "Send on WhatsApp",
+  "text25": "02",
+  "text26": "Office logs your reference",
+  "text27": "03",
+  "text28": "Reply and follow-up",
+  "text29": "Development updates on WhatsApp",
+  "text30": "One short monthly message: what was completed, what is delayed and where the next meeting is.",
+  "text31": "Get updates",
+  "text32": "All rights reserved.",
+  "link21": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Refund & service",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Booking & delivery",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text33": "Citizen desk",
+  "text34": "No payment online",
+  "text35": "Reply in 3 working days",
+  "text36": "Fictional sample profile",
+  "text37": "Back to top",
+  "text38": "A sellable theme by your studio. Replace the sample profile before publishing.",
+  "text39": "Report an issue",
+  "text40": "Citizen desk"
+}

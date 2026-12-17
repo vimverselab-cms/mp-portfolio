@@ -1,0 +1,292 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Office of the Member of Parliament",
+  "text2": "Chat on WhatsApp",
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 42,
+    "height": 42,
+    "loading": "eager"
+  },
+  "image2": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 42,
+    "height": 42,
+    "loading": "eager"
+  },
+  "text3": "Member of Parliament",
+  "text4": "Member of Parliament · Nabagram-2",
+  "link2": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Vision",
+    "href": "/#vision",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Development",
+    "href": "/#development",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Parliament",
+    "href": "/#parliament",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "News",
+    "href": "/#news",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Events",
+    "href": "/#events",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Gallery",
+    "href": "/#gallery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text5": "Citizen desk",
+  "text6": "EN",
+  "link9": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text7": "Citizen desk",
+  "text8": "Say it once. Get a reference.",
+  "text9": "Complaints, suggestions and appointment requests go to the office WhatsApp with a reference number. The office replies manually — no bot, no fee, no agent.",
+  "text10": "First reply in 3 working days.",
+  "text11": "Free",
+  "text12": "Citizen desk",
+  "text13": "Tell the office what happened",
+  "text14": "Roads, electricity, water, health, education or law and order. Attach photos after the first message.",
+  "text15": "Complaint",
+  "text16": "Suggestion",
+  "text17": "Appointment",
+  "text18": "Saved details found",
+  "text19": "Your name, phone and union were filled from this browser.",
+  "text20": "Clear saved details",
+  "text21": "Reporting an issue with",
+  "text22": "Remove",
+  "text23": "Full name",
+  "text24": "Phone number",
+  "text25": "Union / ward",
+  "text26": "Village / area",
+  "text27": "Complaint category",
+  "text28": "Urgency",
+  "text29": "Low",
+  "text30": "Normal",
+  "text31": "High",
+  "text32": "Details",
+  "text33": "0 / 600",
+  "text34": "characters",
+  "text35": "Send photos in the same WhatsApp chat after this message. Quote your reference.",
+  "text36": "Purpose",
+  "text37": "Preferred date",
+  "text38": "Saturday to Thursday. No past dates, up to 60 days ahead.",
+  "text39": "Preferred time",
+  "text40": "Number of people",
+  "text41": "Maximum 6 people per appointment.",
+  "text42": "Anything else?",
+  "text43": "optional",
+  "text44": "Save these details for next time. They stay in this browser only.",
+  "text45": "Send complaint on WhatsApp",
+  "text46": "Nothing is charged or published here. By sending you agree to our",
+  "link10": {
+    "text": "terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text47": "and",
+  "link11": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text48": "Your message is ready in WhatsApp",
+  "text49": "Press send in WhatsApp. The office will log your reference and reply on the same chat.",
+  "text50": "Your reference",
+  "text51": "Expected response",
+  "text52": "Keep this reference. It identifies your file.",
+  "text53": "Open WhatsApp again",
+  "text54": "Submit another",
+  "text55": "If WhatsApp did not open, use the button below. Your reference is saved in this browser.",
+  "text56": "The citizen desk",
+  "text57": "One desk for complaints, ideas and appointments. Run by the constituency office, not a call centre.",
+  "text58": "Friday closed",
+  "text59": "Complaints, suggestions and appointments are free.",
+  "text60": "What happens next",
+  "text61": "Recent submissions",
+  "text62": "Stored locally so you can find your reference. Nothing is sent from here.",
+  "text63": "Clear history",
+  "image3": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 40,
+    "height": 40,
+    "loading": "eager"
+  },
+  "text64": "Member of Parliament",
+  "text65": "Member of Parliament · Nabagram-2",
+  "text66": "A constituency office for Nabagram-2. Development work, parliamentary activity and a citizen desk that keeps a record.",
+  "text67": "Explore",
+  "link12": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Vision",
+    "href": "/#vision",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Development",
+    "href": "/#development",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Parliament",
+    "href": "/#parliament",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "News",
+    "href": "/news",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Gallery",
+    "href": "/#gallery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text68": "Citizen desk",
+  "link18": {
+    "text": "Complaint",
+    "href": "/contact?tab=complaint",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Suggestion",
+    "href": "/contact?tab=suggestion",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Appointment",
+    "href": "/contact?tab=appointment",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text69": "Friday closed",
+  "text70": "Contact the office",
+  "text71": "WhatsApp the office",
+  "text72": "Office hours",
+  "text73": "How it works",
+  "text74": "01",
+  "text75": "Send on WhatsApp",
+  "text76": "02",
+  "text77": "Office logs your reference",
+  "text78": "03",
+  "text79": "Reply and follow-up",
+  "text80": "Development updates on WhatsApp",
+  "text81": "One short monthly message: what was completed, what is delayed and where the next meeting is.",
+  "text82": "Get updates",
+  "text83": "All rights reserved.",
+  "link22": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Refund & service",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Booking & delivery",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text84": "Citizen desk",
+  "text85": "No payment online",
+  "text86": "Reply in 3 working days",
+  "text87": "Fictional sample profile",
+  "text88": "Back to top",
+  "text89": "A sellable theme by your studio. Replace the sample profile before publishing.",
+  "text90": "Call the office",
+  "text91": "WhatsApp the office"
+}

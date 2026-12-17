@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#0B2545",
+    "primaryContrast": "#FBFAF7",
+    "background": "#FBFAF7",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F5F1E8",
+    "text": "#101418",
+    "muted": "#5A626C",
+    "border": "#E4DECF"
+  },
+  "fonts": {
+    "heading": "'\"Libre Baskerville\"', '\"Hind Siliguri\"', 'Georgia', serif",
+    "body": "'Inter', '\"Hind Siliguri\"', system-ui, sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

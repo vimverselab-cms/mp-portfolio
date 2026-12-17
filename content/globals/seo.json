@@ -1,0 +1,10 @@
+{
+  "siteName": "Member of Parliament",
+  "titleTemplate": "%s · Member of Parliament",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Member of Parliament",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}
